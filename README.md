@@ -3,7 +3,7 @@
 End-to-end data warehousing and business intelligence project built with SQL Server and Power BI on NYC Airbnb listing data.
 
 ## Dashboard Preview
-![Airbnb Data Warehouse Dashboard](Screenshot%202026-12-08%20121028.png)
+![Airbnb Data Warehouse Dashboard](dashboard_preview.png)
 
 ## Project Highlights
 - **Data Quality Logging (`DQLog`):** Logged duplicate IDs, missing prices/neighbourhoods, invalid spellings (`brookln`, `manhatan`), missing host verification, and invalid `availability_365` values.
@@ -14,7 +14,7 @@ End-to-end data warehousing and business intelligence project built with SQL Ser
 ## Files in Repository
 - `AIRBNB.sql` – Complete T-SQL script for database creation, data quality logging, ETL cleaning, star schema modeling, and EDA queries.
 - `DW powerbi.pbix` – Interactive Power BI report file.
-- `Screenshot 2026-12-08 121028.png` – Overview snapshot of the Power BI dashboard.
+- `dashboard_preview.png` – Overview snapshot of the Power BI dashboard.
 
 ## Tools & Technologies
 - SQL Server (T-SQL) | Star Schema Data Modeling | ETL & Data Quality | Power BI
